@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1770251562 source:/Users/lightempire/STRUCT_DATA/main.c
+	<stdio.h>
+	<stdlib.h>
+
