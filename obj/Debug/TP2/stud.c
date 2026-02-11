@@ -21,6 +21,11 @@ Etudiant * createstudent(int id, char nom[], float moyenne){
 
 }
 
+// insertion
+Etudiant * insererFin(Etudiant *dernier id, nom, moyenne ){
+
+}
+
 int main(){
     printf("essaie 1 pour devenir milllionnaire ");
 }
